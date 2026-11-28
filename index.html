@@ -1,0 +1,563 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mahinoor Zaman Sayeda | Building Engineering & Construction Management</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,600;0,700;1,600&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        serif: ['Playfair Display', 'serif'],
+                    },
+                    colors: {
+                        primary: '#0f766e',
+                        primaryDark: '#115e59',
+                        secondary: '#1e293b',
+                        accent: '#f0fdfa',
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-slate-50 text-slate-800 antialiased selection:bg-teal-700 selection:text-white">
+
+    <!-- Navigation -->
+    <nav class="fixed top-0 w-full bg-white/90 backdrop-blur-md border-b border-slate-200 z-50">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16">
+                <a href="#" class="font-serif text-xl font-bold text-slate-900 tracking-tight">
+                    Mahinoor<span class="text-teal-700">.</span>
+                </a>
+                
+                <!-- Desktop Menu -->
+                <div class="hidden md:flex space-x-8 text-sm font-medium text-slate-600">
+                    <a href="#about" class="hover:text-teal-700 transition">About & Education</a>
+                    <a href="#research" class="hover:text-teal-700 transition">Thesis & Publications</a>
+                    <a href="#experience" class="hover:text-teal-700 transition">Field & Training</a>
+                    <a href="#projects" class="hover:text-teal-700 transition">Design & Engineering</a>
+                    <a href="#leadership" class="hover:text-teal-700 transition">Leadership</a>
+                    <a href="#contact" class="px-4 py-2 bg-teal-700 text-white rounded-lg hover:bg-teal-800 transition">Contact</a>
+                </div>
+
+                <!-- Mobile Menu Button -->
+                <button id="mobile-menu-btn" class="md:hidden p-2 rounded-lg text-slate-600 hover:bg-slate-100">
+                    <i data-lucide="menu" class="w-6 h-6"></i>
+                </button>
+            </div>
+        </div>
+
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="hidden md:hidden bg-white border-b border-slate-200 px-4 pt-2 pb-4 space-y-2 text-sm font-medium text-slate-700">
+            <a href="#about" class="block py-2 hover:text-teal-700">About & Education</a>
+            <a href="#research" class="block py-2 hover:text-teal-700">Thesis & Publications</a>
+            <a href="#experience" class="block py-2 hover:text-teal-700">Field & Training</a>
+            <a href="#projects" class="block py-2 hover:text-teal-700">Design & Engineering</a>
+            <a href="#leadership" class="block py-2 hover:text-teal-700">Leadership</a>
+            <a href="#contact" class="block py-2 text-teal-700 font-semibold">Contact</a>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="pt-28 pb-20 md:pt-36 md:pb-28 bg-gradient-to-br from-slate-900 via-slate-800 to-teal-950 text-white">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="max-w-3xl">
+                <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-teal-500/10 border border-teal-400/20 text-teal-300 text-xs font-medium mb-6">
+                    <span class="w-2 h-2 rounded-full bg-teal-400 animate-pulse"></span>
+                    B.Sc. in Building Engineering & Construction Management, RUET
+                </div>
+                <h1 class="font-serif text-4xl sm:text-5xl md:text-6xl font-bold tracking-tight leading-tight mb-6">
+                    Mahinoor Zaman Sayeda
+                </h1>
+                <p class="text-lg sm:text-xl text-slate-300 leading-relaxed mb-8 font-light">
+                    Final-year undergraduate student at Rajshahi University of Engineering & Technology (RUET)—bridging architectural design, structural analysis, cost estimation, and sustainable life cycle assessment (LCA).
+                </p>
+                <div class="flex flex-wrap gap-4">
+                    <a href="#research" class="px-6 py-3 bg-teal-600 hover:bg-teal-500 text-white font-medium rounded-lg transition inline-flex items-center gap-2 shadow-lg shadow-teal-950/50">
+                        Explore Research <i data-lucide="arrow-right" class="w-4 h-4"></i>
+                    </a>
+                    <a href="#contact" class="px-6 py-3 bg-white/10 hover:bg-white/20 text-white font-medium rounded-lg border border-white/15 transition inline-flex items-center gap-2">
+                        Get in Touch
+                    </a>
+                </div>
+            </div>
+
+            <!-- Quick Stats -->
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-6 mt-16 pt-10 border-t border-white/10">
+                <div>
+                    <div class="text-3xl font-bold text-teal-400">3.60</div>
+                    <div class="text-xs text-slate-400 uppercase tracking-wider mt-1">CGPA (Up to 6th Sem)</div>
+                </div>
+                <div>
+                    <div class="text-3xl font-bold text-teal-400">5</div>
+                    <div class="text-xs text-slate-400 uppercase tracking-wider mt-1">Conference Papers</div>
+                </div>
+                <div>
+                    <div class="text-3xl font-bold text-teal-400">5.60%</div>
+                    <div class="text-xs text-slate-400 uppercase tracking-wider mt-1">Cost Model MAE (CBR+GA)</div>
+                </div>
+                <div>
+                    <div class="text-3xl font-bold text-teal-400">May 2027</div>
+                    <div class="text-xs text-slate-400 uppercase tracking-wider mt-1">Expected Graduation</div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- About & Education -->
+    <section id="about" class="py-20 bg-white">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid md:grid-cols-12 gap-12 items-start">
+                <!-- Left: Profile & Interests -->
+                <div class="md:col-span-7 space-y-6">
+                    <div class="text-xs font-bold uppercase tracking-widest text-teal-700">01 / Profile</div>
+                    <h2 class="font-serif text-3xl font-bold text-slate-900">Counting the Hidden Environmental Cost of Buildings</h2>
+                    <p class="text-slate-600 leading-relaxed">
+                        Building Engineering & Construction Management sits between design and delivery, where a building has to be drawn, analysed, costed, and built. What holds my attention is the environmental cost of building—which is largely spent before anyone moves in and is rarely counted.
+                    </p>
+                    <p class="text-slate-600 leading-relaxed">
+                        Life cycle assessment (LCA) is the tool I count it with, running through my undergraduate thesis and most of my published work. I favour research that stays close to the ground: built on real bills of quantities (BOQ) and project records rather than assumptions.
+                    </p>
+
+                    <div class="pt-4">
+                        <h3 class="text-sm font-bold uppercase tracking-wider text-slate-900 mb-3">Research Interests</h3>
+                        <div class="flex flex-wrap gap-2">
+                            <span class="px-3 py-1.5 bg-teal-50 text-teal-800 border border-teal-200 rounded-md text-xs font-medium">Life Cycle Assessment (LCA)</span>
+                            <span class="px-3 py-1.5 bg-teal-50 text-teal-800 border border-teal-200 rounded-md text-xs font-medium">Embodied Carbon</span>
+                            <span class="px-3 py-1.5 bg-teal-50 text-teal-800 border border-teal-200 rounded-md text-xs font-medium">Sustainable Construction Materials</span>
+                            <span class="px-3 py-1.5 bg-teal-50 text-teal-800 border border-teal-200 rounded-md text-xs font-medium">ML in Project Scheduling</span>
+                            <span class="px-3 py-1.5 bg-teal-50 text-teal-800 border border-teal-200 rounded-md text-xs font-medium">Building Energy Efficiency</span>
+                            <span class="px-3 py-1.5 bg-teal-50 text-teal-800 border border-teal-200 rounded-md text-xs font-medium">BIM & Digital Twins for Fire Safety</span>
+                        </div>
+                    </div>
+
+                    <div class="pt-2">
+                        <h3 class="text-sm font-bold uppercase tracking-wider text-slate-900 mb-3">Technical & Software Stack</h3>
+                        <div class="flex flex-wrap gap-2">
+                            <span class="px-3 py-1.5 bg-slate-100 text-slate-700 rounded-md text-xs font-medium">AutoCAD (2D Drafting)</span>
+                            <span class="px-3 py-1.5 bg-slate-100 text-slate-700 rounded-md text-xs font-medium">Autodesk Revit (BIM)</span>
+                            <span class="px-3 py-1.5 bg-slate-100 text-slate-700 rounded-md text-xs font-medium">ETABS (FEA)</span>
+                            <span class="px-3 py-1.5 bg-slate-100 text-slate-700 rounded-md text-xs font-medium">openLCA 2.7.0</span>
+                            <span class="px-3 py-1.5 bg-slate-100 text-slate-700 rounded-md text-xs font-medium">One Click LCA</span>
+                            <span class="px-3 py-1.5 bg-slate-100 text-slate-700 rounded-md text-xs font-medium">SketchUp</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right: Education -->
+                <div class="md:col-span-5 bg-slate-50 p-8 rounded-2xl border border-slate-200">
+                    <h3 class="font-serif text-xl font-bold text-slate-900 mb-6 flex items-center gap-2">
+                        <i data-lucide="graduation-cap" class="w-5 h-5 text-teal-700"></i> Education
+                    </h3>
+                    <div class="space-y-6 relative before:absolute before:inset-0 before:ml-2.5 before:-translate-x-px before:h-full before:w-0.5 before:bg-slate-200">
+                        <div class="relative pl-8">
+                            <span class="absolute left-0 top-1.5 w-5 h-5 rounded-full bg-teal-700 border-4 border-white shadow"></span>
+                            <div class="text-xs font-semibold text-teal-700">2022 – Present (Expected May 2027)</div>
+                            <h4 class="font-bold text-slate-900 mt-0.5">B.Sc. in Building Engineering & Construction Management</h4>
+                            <p class="text-sm text-slate-600">Rajshahi University of Engineering & Technology (RUET)</p>
+                            <span class="inline-block mt-2 px-2.5 py-0.5 bg-teal-100 text-teal-800 text-xs font-semibold rounded">CGPA: 3.60 (up to 6th semester)</span>
+                        </div>
+
+                        <div class="relative pl-8">
+                            <span class="absolute left-0 top-1.5 w-5 h-5 rounded-full bg-slate-400 border-4 border-white"></span>
+                            <div class="text-xs font-semibold text-slate-500">2019 – 2021</div>
+                            <h4 class="font-bold text-slate-900 mt-0.5">Higher Secondary Certificate (Science)</h4>
+                            <p class="text-sm text-slate-600">Birshreshtha Munshi Abdur Rouf Public College, Dhaka</p>
+                            <span class="inline-block mt-2 px-2.5 py-0.5 bg-slate-200 text-slate-800 text-xs font-semibold rounded">GPA: 5.00</span>
+                        </div>
+
+                        <div class="relative pl-8">
+                            <span class="absolute left-0 top-1.5 w-5 h-5 rounded-full bg-slate-400 border-4 border-white"></span>
+                            <div class="text-xs font-semibold text-slate-500">2017 – 2019</div>
+                            <h4 class="font-bold text-slate-900 mt-0.5">Secondary School Certificate (Science)</h4>
+                            <p class="text-sm text-slate-600">Jatrabari PDB High School, Dhaka</p>
+                            <span class="inline-block mt-2 px-2.5 py-0.5 bg-slate-200 text-slate-800 text-xs font-semibold rounded">GPA: 5.00</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Thesis & Publications -->
+    <section id="research" class="py-20 bg-slate-50 border-t border-slate-200">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="max-w-2xl mb-12">
+                <div class="text-xs font-bold uppercase tracking-widest text-teal-700 mb-2">02 / Academic Research</div>
+                <h2 class="font-serif text-3xl font-bold text-slate-900">Undergraduate Thesis & Publications</h2>
+                <p class="text-slate-600 mt-2">Empirical studies on life cycle environmental impacts, machine learning cost estimation, and sustainable building systems.</p>
+            </div>
+
+            <!-- Featured Thesis Card -->
+            <div class="bg-white rounded-2xl p-8 border border-teal-200 shadow-sm mb-10 relative overflow-hidden">
+                <div class="absolute top-0 right-0 bg-teal-700 text-white text-xs font-bold px-4 py-1.5 rounded-bl-xl">
+                    UNDERGRADUATE THESIS
+                </div>
+                <h3 class="font-serif text-2xl font-bold text-slate-900 pr-32">
+                    Comparative LCA of High-Rise RCC Buildings in Rajshahi
+                </h3>
+                <p class="text-sm text-teal-700 font-medium mt-1">
+                    Supervisor: Mehedi Hasan, Assistant Professor, Dept. of BECM, RUET
+                </p>
+                <p class="text-slate-600 mt-4 leading-relaxed">
+                    Assessing the cradle-to-grave environmental footprint of reinforced concrete towers in Rajshahi—evaluating material and water demand before occupancy. Models supplementary cementitious substitutions (Fly Ash, GGBFS) and Recycled Coarse Aggregate (RCA) across six impact categories (GWP, ADP, PED, AP, EP, RI) with full sensitivity analysis to establish a local low-carbon benchmark.
+                </p>
+                <div class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-6 gap-3 mt-6 pt-6 border-t border-slate-100">
+                    <div class="bg-slate-50 p-3 rounded-lg text-center">
+                        <div class="text-xs text-slate-500">GWP</div>
+                        <div class="font-bold text-slate-800 text-sm">Global Warming</div>
+                    </div>
+                    <div class="bg-slate-50 p-3 rounded-lg text-center">
+                        <div class="text-xs text-slate-500">ADP</div>
+                        <div class="font-bold text-slate-800 text-sm">Abiotic Depletion</div>
+                    </div>
+                    <div class="bg-slate-50 p-3 rounded-lg text-center">
+                        <div class="text-xs text-slate-500">PED</div>
+                        <div class="font-bold text-slate-800 text-sm">Primary Energy</div>
+                    </div>
+                    <div class="bg-slate-50 p-3 rounded-lg text-center">
+                        <div class="text-xs text-slate-500">AP</div>
+                        <div class="font-bold text-slate-800 text-sm">Acidification</div>
+                    </div>
+                    <div class="bg-slate-50 p-3 rounded-lg text-center">
+                        <div class="text-xs text-slate-500">EP</div>
+                        <div class="font-bold text-slate-800 text-sm">Eutrophication</div>
+                    </div>
+                    <div class="bg-slate-50 p-3 rounded-lg text-center">
+                        <div class="text-xs text-slate-500">RI</div>
+                        <div class="font-bold text-slate-800 text-sm">Respiratory Impact</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Conference Papers Grid -->
+            <div class="grid md:grid-cols-2 gap-6">
+                <!-- Paper 1 -->
+                <div class="bg-white p-6 rounded-xl border border-slate-200 hover:border-teal-400 transition flex flex-col justify-between">
+                    <div>
+                        <div class="flex justify-between items-start gap-4 mb-3">
+                            <span class="text-xs font-bold text-slate-400">PAPER 01</span>
+                            <span class="px-2.5 py-0.5 bg-emerald-100 text-emerald-800 text-xs font-semibold rounded-full">Published</span>
+                        </div>
+                        <h4 class="font-bold text-lg text-slate-900">Contribution of CBR and GA to Predict the Cost Estimation in a Project</h4>
+                        <p class="text-xs text-teal-700 font-medium mt-1">ICCEI 2025 • RUET, Rajshahi (Dec 2025)</p>
+                        <p class="text-sm text-slate-600 mt-3 leading-relaxed">
+                            Hybrid Case-Based Reasoning (CBR) and Genetic Algorithm (GA) model built on 590 historical construction projects. Achieved a <strong>5.60% Mean Absolute Error</strong> for preliminary-stage budgeting via automated attribute weighting.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Paper 2 -->
+                <div class="bg-white p-6 rounded-xl border border-slate-200 hover:border-teal-400 transition flex flex-col justify-between">
+                    <div>
+                        <div class="flex justify-between items-start gap-4 mb-3">
+                            <span class="text-xs font-bold text-slate-400">PAPER 02</span>
+                            <span class="px-2.5 py-0.5 bg-blue-100 text-blue-800 text-xs font-semibold rounded-full">Accepted</span>
+                        </div>
+                        <h4 class="font-bold text-lg text-slate-900">ML in Project Scheduling: A Review of Predictive Analytics and Resource Optimization</h4>
+                        <p class="text-xs text-teal-700 font-medium mt-1">ICCESD 2026 • KUET, Khulna</p>
+                        <p class="text-sm text-slate-600 mt-3 leading-relaxed">
+                            Synthesizes machine learning applications addressing deterministic gaps in CPM/PERT across predictive analytics, resource optimization, and BIM/PMIS integration.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Paper 3 -->
+                <div class="bg-white p-6 rounded-xl border border-slate-200 hover:border-teal-400 transition flex flex-col justify-between">
+                    <div>
+                        <div class="flex justify-between items-start gap-4 mb-3">
+                            <span class="text-xs font-bold text-slate-400">PAPER 03</span>
+                            <span class="px-2.5 py-0.5 bg-amber-100 text-amber-800 text-xs font-semibold rounded-full">Submitted</span>
+                        </div>
+                        <h4 class="font-bold text-lg text-slate-900">Embodied Carbon Assessment of a Government Administrative Building Extension</h4>
+                        <p class="text-xs text-teal-700 font-medium mt-1">ICACE 2026 • CUET, Chattogram</p>
+                        <p class="text-sm text-slate-600 mt-3 leading-relaxed">
+                            BOQ-driven cradle-to-gate assessment (204 m³ concrete, 30.5 tonnes steel) modelled in openLCA 2.7.0 against the ELCD database using the CML-IA 100-year baseline method.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Paper 4 -->
+                <div class="bg-white p-6 rounded-xl border border-slate-200 hover:border-teal-400 transition flex flex-col justify-between">
+                    <div>
+                        <div class="flex justify-between items-start gap-4 mb-3">
+                            <span class="text-xs font-bold text-slate-400">PAPER 04</span>
+                            <span class="px-2.5 py-0.5 bg-blue-100 text-blue-800 text-xs font-semibold rounded-full">Accepted (Oral)</span>
+                        </div>
+                        <h4 class="font-bold text-lg text-slate-900">Environmental Footprint of Construction and Sustainable Development in Bangladesh</h4>
+                        <p class="text-xs text-teal-700 font-medium mt-1">ICERIE 2027 • SUST, Sylhet</p>
+                        <p class="text-sm text-slate-600 mt-3 leading-relaxed">
+                            Evaluates the environmental burden of Bangladesh's construction sector and demonstrates how standardized LCA tools (e.g., One Click LCA) can inform regulatory frameworks.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Paper 5 -->
+                <div class="bg-white p-6 rounded-xl border border-slate-200 hover:border-teal-400 transition md:col-span-2">
+                    <div class="flex justify-between items-start gap-4 mb-3">
+                        <span class="text-xs font-bold text-slate-400">PAPER 05</span>
+                        <span class="px-2.5 py-0.5 bg-blue-100 text-blue-800 text-xs font-semibold rounded-full">Accepted (Oral)</span>
+                    </div>
+                    <h4 class="font-bold text-lg text-slate-900">Environmental and Economic Trade-offs of Smart HVAC Controls in Bangladesh</h4>
+                    <p class="text-xs text-teal-700 font-medium mt-1">ICERIE 2027 • SUST, Sylhet</p>
+                    <p class="text-sm text-slate-600 mt-3 leading-relaxed">
+                        Balances operational energy and carbon reductions against upfront capital installation costs in the Bangladeshi building context, providing owners and designers with dual economic-environmental decision metrics.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Field Experience & Industrial Training -->
+    <section id="experience" class="py-20 bg-white border-t border-slate-200">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="max-w-2xl mb-12">
+                <div class="text-xs font-bold uppercase tracking-widest text-teal-700 mb-2">03 / Site & Field Practice</div>
+                <h2 class="font-serif text-3xl font-bold text-slate-900">Industrial Training & Field Work</h2>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-8">
+                <!-- Card 1 -->
+                <div class="p-6 rounded-2xl bg-slate-50 border border-slate-200">
+                    <div class="w-10 h-10 rounded-lg bg-teal-700 text-white flex items-center justify-center mb-4">
+                        <i data-lucide="hard-hat" class="w-5 h-5"></i>
+                    </div>
+                    <div class="text-xs font-semibold text-teal-700">6 – 20 September 2026</div>
+                    <h3 class="font-bold text-lg text-slate-900 mt-1">Industrial Internship</h3>
+                    <p class="text-xs text-slate-500 font-medium mb-3">AL-AKSHA Developers Pvt. Ltd., Rajshahi</p>
+                    <p class="text-sm text-slate-600 leading-relaxed">
+                        Daily site supervision across three live high-rise sites: ramp/staircase works at <strong>Al-Aksha City (B+G+13)</strong>, bored cast-in-situ piling at <strong>MA Tower (B+G+9)</strong>, and column, beam & slab reinforcement/formwork inspection at <strong>Al-Aksha Vista (B+G+9)</strong>.
+                    </p>
+                </div>
+
+                <!-- Card 2 -->
+                <div class="p-6 rounded-2xl bg-slate-50 border border-slate-200">
+                    <div class="w-10 h-10 rounded-lg bg-teal-700 text-white flex items-center justify-center mb-4">
+                        <i data-lucide="compass" class="w-5 h-5"></i>
+                    </div>
+                    <div class="text-xs font-semibold text-teal-700">Three-Week Field Programme</div>
+                    <h3 class="font-bold text-lg text-slate-900 mt-1">Site Surveying & Levelling</h3>
+                    <p class="text-xs text-slate-500 font-medium mb-3">Dept. of BECM, RUET</p>
+                    <p class="text-sm text-slate-600 leading-relaxed">
+                        Executed theodolite traversing, differential levelling, and plane table surveying from first principles—reducing angular/linear field readings within permissible closing errors and plotting finished site plans on-site.
+                    </p>
+                </div>
+
+                <!-- Card 3 -->
+                <div class="p-6 rounded-2xl bg-slate-50 border border-slate-200">
+                    <div class="w-10 h-10 rounded-lg bg-teal-700 text-white flex items-center justify-center mb-4">
+                        <i data-lucide="truck" class="w-5 h-5"></i>
+                    </div>
+                    <div class="text-xs font-semibold text-teal-700">Site Study & Technical Presentation</div>
+                    <h3 class="font-bold text-lg text-slate-900 mt-1">Construction Plant & Procurement</h3>
+                    <p class="text-xs text-slate-500 font-medium mb-3">Batching Plants & Cycle Auditing</p>
+                    <p class="text-sm text-slate-600 leading-relaxed">
+                        Field evaluation of ready-mix concrete batching plants, transit mixers, wheel loaders, and road compaction rollers, paired with a 9-stage construction procurement audit framework.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Engineering & Architectural Projects -->
+    <section id="projects" class="py-20 bg-slate-50 border-t border-slate-200">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="max-w-2xl mb-12">
+                <div class="text-xs font-bold uppercase tracking-widest text-teal-700 mb-2">04 / Portfolio Works</div>
+                <h2 class="font-serif text-3xl font-bold text-slate-900">Structural, BIM & Architectural Projects</h2>
+                <p class="text-slate-600 mt-2">Selected studio models, structural analyses, campus landscape design, and architectural case studies.</p>
+            </div>
+
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+                <!-- Project 1 -->
+                <div class="bg-white rounded-xl p-6 border border-slate-200 shadow-sm">
+                    <span class="text-xs font-bold text-teal-700 uppercase">Structural Design • BNBC 2020</span>
+                    <h3 class="font-bold text-lg text-slate-900 mt-1">10-Storey Seismic Load Analysis</h3>
+                    <p class="text-sm text-slate-600 mt-2 leading-relaxed">
+                        Calculated seismic base shear (<strong>2,992 kN</strong>, T = 0.995 s) and vertical lateral force distribution (up to 603.70 kN at roof) for a 40m × 20m RCC moment-resisting frame in Khulna per BNBC 2020.
+                    </p>
+                </div>
+
+                <!-- Project 2 -->
+                <div class="bg-white rounded-xl p-6 border border-slate-200 shadow-sm">
+                    <span class="text-xs font-bold text-teal-700 uppercase">Finite Element Modelling • ETABS</span>
+                    <h3 class="font-bold text-lg text-slate-900 mt-1">Multi-Storey RCC Frame Analysis</h3>
+                    <p class="text-sm text-slate-600 mt-2 leading-relaxed">
+                        3D structural modelling under Working Stress Design (WSD) combinations—verifying storey drift, displaced shapes, Moment 3-3 diagrams, and exporting column reactions for foundation design.
+                    </p>
+                </div>
+
+                <!-- Project 3 -->
+                <div class="bg-white rounded-xl p-6 border border-slate-200 shadow-sm">
+                    <span class="text-xs font-bold text-teal-700 uppercase">Drafting & BIM • AutoCAD & Revit</span>
+                    <h3 class="font-bold text-lg text-slate-900 mt-1">Commercial Mall & BIM Models</h3>
+                    <p class="text-sm text-slate-600 mt-2 leading-relaxed">
+                        Dimensioned 112' × 141' shopping mall floor plan in AutoCAD alongside multi-storey and courtyard BIM models in Autodesk Revit with level-by-level structural verification.
+                    </p>
+                </div>
+
+                <!-- Project 4 -->
+                <div class="bg-white rounded-xl p-6 border border-slate-200 shadow-sm">
+                    <span class="text-xs font-bold text-teal-700 uppercase">Landscape Architecture • RUET</span>
+                    <h3 class="font-bold text-lg text-slate-900 mt-1">Library–Pond–GCE Zone Masterplan</h3>
+                    <p class="text-sm text-slate-600 mt-2 leading-relaxed">
+                        Group campus redesign centering on the water body—integrating terraced ghat steps for stormwater/biodiversity, open-air study pavilions, shaded seating, and solar footpath signage.
+                    </p>
+                </div>
+
+                <!-- Project 5 -->
+                <div class="bg-white rounded-xl p-6 border border-slate-200 shadow-sm">
+                    <span class="text-xs font-bold text-teal-700 uppercase">Architectural Studio • 1:3.5" Scale</span>
+                    <h3 class="font-bold text-lg text-slate-900 mt-1">Interlocking Circular Vacation House</h3>
+                    <p class="text-sm text-slate-600 mt-2 leading-relaxed">
+                        Two-storey physical model resolving radial interior partitions, an interlocking entrance junction, upper projecting balcony, and removable floor discs.
+                    </p>
+                </div>
+
+                <!-- Project 6 -->
+                <div class="bg-white rounded-xl p-6 border border-slate-200 shadow-sm">
+                    <span class="text-xs font-bold text-teal-700 uppercase">Architectural Case Studies</span>
+                    <h3 class="font-bold text-lg text-slate-900 mt-1">Smith House, Bauhaus & IIM Ahmedabad</h3>
+                    <p class="text-sm text-slate-600 mt-2 leading-relaxed">
+                        Redrew plans, sections, and elevations to analyze solid-void hierarchy, circulation flow, passive climate shading, and modernist spatial zoning.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Leadership & Extracurriculars -->
+    <section id="leadership" class="py-20 bg-white border-t border-slate-200">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="max-w-2xl mb-12">
+                <div class="text-xs font-bold uppercase tracking-widest text-teal-700 mb-2">05 / Governance & Outreach</div>
+                <h2 class="font-serif text-3xl font-bold text-slate-900">Leadership, Moderation & Campus Roles</h2>
+            </div>
+
+            <div class="grid md:grid-cols-2 gap-8">
+                <div class="space-y-4">
+                    <div class="p-5 rounded-xl border border-slate-200 bg-slate-50">
+                        <div class="flex justify-between items-center">
+                            <h3 class="font-bold text-slate-900">General Secretary</h3>
+                            <span class="text-xs font-semibold text-teal-700 bg-teal-50 px-2.5 py-1 rounded">2025 – 2026</span>
+                        </div>
+                        <p class="text-sm text-slate-600 mt-1">BECM Club, RUET — Directing daily club operations, executive meetings, and national technical/cultural events.</p>
+                    </div>
+
+                    <div class="p-5 rounded-xl border border-slate-200 bg-slate-50">
+                        <div class="flex justify-between items-center">
+                            <h3 class="font-bold text-slate-900">Vice President (Strategy)</h3>
+                            <span class="text-xs font-semibold text-teal-700 bg-teal-50 px-2.5 py-1 rounded">2025 – 2026</span>
+                        </div>
+                        <p class="text-sm text-slate-600 mt-1">RUET Career Forum (RCF) — Board of Directors role leading flagship career fair strategy and corporate HR relations (previously Asst. Planning & Dev. Secretary, 2024–25).</p>
+                    </div>
+
+                    <div class="p-5 rounded-xl border border-slate-200 bg-slate-50">
+                        <div class="flex justify-between items-center">
+                            <h3 class="font-bold text-slate-900">Deputy Director, Sponsorship & Budget</h3>
+                            <span class="text-xs font-semibold text-teal-700 bg-teal-50 px-2.5 py-1 rounded">2024 – 2025</span>
+                        </div>
+                        <p class="text-sm text-slate-600 mt-1">Hult Prize at RUET — Managed corporate sponsorship acquisition and budget allocation for the OnCampus social entrepreneurship round.</p>
+                    </div>
+                </div>
+
+                <div class="space-y-4">
+                    <div class="p-5 rounded-xl border border-slate-200 bg-slate-50">
+                        <div class="flex justify-between items-center">
+                            <h3 class="font-bold text-slate-900">Class Representative (21 Series)</h3>
+                            <span class="text-xs font-semibold text-teal-700 bg-teal-50 px-2.5 py-1 rounded">2025 – Present</span>
+                        </div>
+                        <p class="text-sm text-slate-600 mt-1">Dept. of BECM, RUET — Coordinating academic schedules, examinations, and student-faculty communication.</p>
+                    </div>
+
+                    <div class="p-5 rounded-xl border border-slate-200 bg-slate-50">
+                        <div class="flex justify-between items-center">
+                            <h3 class="font-bold text-slate-900">Event Host & Programme Moderator</h3>
+                            <span class="text-xs font-semibold text-slate-600">2025 – 2026</span>
+                        </div>
+                        <p class="text-sm text-slate-600 mt-1">Anchored national and departmental flagship programmes including <em>Construct Carnival 2.0</em> and BECM Departmental Farewells (2025 & 2026).</p>
+                    </div>
+
+                    <div class="p-5 rounded-xl border border-slate-200 bg-slate-50">
+                        <div class="flex justify-between items-center">
+                            <h3 class="font-bold text-slate-900">Debate & Campus Ambassadorship</h3>
+                            <span class="text-xs font-semibold text-slate-600">2024 – 2025</span>
+                        </div>
+                        <p class="text-sm text-slate-600 mt-1">Debated for Team Divine at RUETdc Inter-Department Tournament 2024; served as Campus Ambassador for Televerse 1.0 (CUET) and Face the Case 4.0 (IEEE CUET).</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact & Footer -->
+    <footer id="contact" class="bg-slate-900 text-white py-16">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid md:grid-cols-2 gap-10 items-center pb-12 border-b border-slate-800">
+                <div>
+                    <div class="text-xs font-bold uppercase tracking-widest text-teal-400 mb-2">06 / Contact</div>
+                    <h2 class="font-serif text-3xl font-bold">Let’s Connect</h2>
+                    <p class="text-slate-400 mt-3 max-w-md">
+                        Open to research collaborations in life cycle assessment, sustainable construction materials, BIM, and construction project management.
+                    </p>
+                </div>
+
+                <div class="space-y-4">
+                    <a href="mailto:rnmahinoor@gmail.com" class="flex items-center gap-4 p-4 rounded-xl bg-slate-800/80 hover:bg-slate-800 border border-slate-700 transition">
+                        <div class="w-10 h-10 rounded-lg bg-teal-600/20 text-teal-400 flex items-center justify-center">
+                            <i data-lucide="mail" class="w-5 h-5"></i>
+                        </div>
+                        <div>
+                            <div class="text-xs text-slate-400">Email</div>
+                            <div class="font-medium">rnmahinoor@gmail.com</div>
+                        </div>
+                    </a>
+
+                    <a href="https://linkedin.com/in/mahinoor-zaman" target="_blank" rel="noopener" class="flex items-center gap-4 p-4 rounded-xl bg-slate-800/80 hover:bg-slate-800 border border-slate-700 transition">
+                        <div class="w-10 h-10 rounded-lg bg-teal-600/20 text-teal-400 flex items-center justify-center">
+                            <i data-lucide="linkedin" class="w-5 h-5"></i>
+                        </div>
+                        <div>
+                            <div class="text-xs text-slate-400">LinkedIn</div>
+                            <div class="font-medium">linkedin.com/in/mahinoor-zaman</div>
+                        </div>
+                    </a>
+
+                    <div class="flex items-center gap-4 p-4 rounded-xl bg-slate-800/80 border border-slate-700">
+                        <div class="w-10 h-10 rounded-lg bg-teal-600/20 text-teal-400 flex items-center justify-center">
+                            <i data-lucide="phone" class="w-5 h-5"></i>
+                        </div>
+                        <div>
+                            <div class="text-xs text-slate-400">Phone & Location</div>
+                            <div class="font-medium">+880 1518-917549 • Rajshahi, Bangladesh</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="pt-8 flex flex-col sm:flex-row justify-between items-center text-xs text-slate-500 gap-4">
+                <div>© 2026 Mahinoor Zaman Sayeda. All rights reserved.</div>
+                <div>Dept. of Building Engineering & Construction Management, RUET</div>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        lucide.createIcons();
+
+        const btn = document.getElementById('mobile-menu-btn');
+        const menu = document.getElementById('mobile-menu');
+        btn.addEventListener('click', () => {
+            menu.classList.toggle('hidden');
+        });
+    </script>
+</body>
+</html>
